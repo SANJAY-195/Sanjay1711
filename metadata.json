@@ -1,0 +1,7 @@
+{
+  "name": "GreyAtlas",
+  "description": "GreyAtlas is a premium luxury travel platform offering seamless booking for international flights, 5-star hotels, and curated holiday packages with an integrated wallet system.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
